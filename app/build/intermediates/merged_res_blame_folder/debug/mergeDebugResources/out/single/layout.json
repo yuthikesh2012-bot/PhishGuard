@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "C:\\Users\\Yuthikesh\\.gradle\\daemon\\8.13\\com.example.phishguard.app-mergeDebugResources-30:\\layout\\activity_analyze.xml",
+        "source": "C:\\Users\\Yuthikesh\\.gradle\\daemon\\8.13\\com.example.phishguard.app-main-33:\\layout\\activity_analyze.xml"
+    },
+    {
+        "merged": "C:\\Users\\Yuthikesh\\.gradle\\daemon\\8.13\\com.example.phishguard.app-mergeDebugResources-30:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\Yuthikesh\\.gradle\\daemon\\8.13\\com.example.phishguard.app-main-33:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.example.phishguard.app-mergeDebugResources-30:/layout/activity_analyze.xml",
+        "source": "com.example.phishguard.app-main-33:/layout/activity_analyze.xml"
+    },
+    {
+        "merged": "C:\\Users\\Yuthikesh\\.gradle\\daemon\\8.13\\com.example.phishguard.app-mergeDebugResources-30:\\layout\\activity_result.xml",
+        "source": "C:\\Users\\Yuthikesh\\.gradle\\daemon\\8.13\\com.example.phishguard.app-main-33:\\layout\\activity_result.xml"
+    },
+    {
+        "merged": "C:\\Users\\Yuthikesh\\.gradle\\daemon\\8.13\\com.example.phishguard.app-mergeDebugResources-30:\\layout\\activity_tips.xml",
+        "source": "C:\\Users\\Yuthikesh\\.gradle\\daemon\\8.13\\com.example.phishguard.app-main-33:\\layout\\activity_tips.xml"
+    }
+]

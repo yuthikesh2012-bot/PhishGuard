@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "com.example.phishguard.app-mergeDebugResources-30:/layout/activity_tips.xml",
+        "source": "com.example.phishguard.app-main-33:/layout/activity_tips.xml"
+    },
+    {
+        "merged": "com.example.phishguard.app-mergeDebugResources-30:/layout/activity_analyze.xml",
+        "source": "com.example.phishguard.app-main-33:/layout/activity_analyze.xml"
+    },
+    {
+        "merged": "com.example.phishguard.app-mergeDebugResources-30:/layout/activity_result.xml",
+        "source": "com.example.phishguard.app-main-33:/layout/activity_result.xml"
+    },
+    {
+        "merged": "com.example.phishguard.app-mergeDebugResources-30:/layout/activity_main.xml",
+        "source": "com.example.phishguard.app-main-33:/layout/activity_main.xml"
+    }
+]

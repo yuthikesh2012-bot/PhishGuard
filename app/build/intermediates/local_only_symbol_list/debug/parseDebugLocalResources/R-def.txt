@@ -1,0 +1,31 @@
+R_DEF: Internal format may change without notice
+local
+color accent
+color background
+color danger
+color primary
+color primary_variant
+color success
+color surface
+color text_primary
+color text_secondary
+drawable card_background
+drawable ic_shield
+id analyzeBtn
+id analyzeCard
+id analyze_title
+id emailInput
+id inputCard
+id logo
+id resultText
+id startBtn
+id subtitle
+id tipsBtn
+id tipsCard
+id tipsText
+id title
+layout activity_analyze
+layout activity_main
+layout activity_result
+layout activity_tips
+style Theme.PhishGuard
